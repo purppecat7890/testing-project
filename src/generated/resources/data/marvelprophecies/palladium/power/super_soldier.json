@@ -1,0 +1,86 @@
+{
+  "abilities": {
+    "jump_boost": {
+      "type": "palladium:attribute_modifier",
+      "modifiers": {
+        "amount": 0.45,
+        "attribute": "minecraft:jump_strength",
+        "operation": "add_multiplied_total"
+      },
+      "properties": {
+        "description": {
+          "translate": "ability.marvelprophecies.super_soldier.jump_boost.description"
+        },
+        "icon": {
+          "type": "palladium:item",
+          "item": {
+            "id": "minecraft:rabbit_foot"
+          }
+        },
+        "title": {
+          "translate": "ability.marvelprophecies.super_soldier.jump_boost"
+        }
+      }
+    },
+    "physique": {
+      "type": "palladium:attribute_modifier",
+      "modifiers": [
+        {
+          "amount": 8.0,
+          "attribute": "minecraft:armor",
+          "operation": "add_value"
+        },
+        {
+          "amount": 4.0,
+          "attribute": "minecraft:armor_toughness",
+          "operation": "add_value"
+        }
+      ],
+      "properties": {
+        "description": {
+          "translate": "ability.marvelprophecies.super_soldier.physique.description"
+        },
+        "icon": {
+          "type": "palladium:item",
+          "item": {
+            "id": "minecraft:iron_chestplate"
+          }
+        },
+        "title": {
+          "translate": "ability.marvelprophecies.super_soldier.physique"
+        }
+      }
+    },
+    "speed": {
+      "type": "palladium:attribute_modifier",
+      "modifiers": {
+        "amount": 0.55,
+        "attribute": "minecraft:movement_speed",
+        "operation": "add_multiplied_total"
+      },
+      "properties": {
+        "description": {
+          "translate": "ability.marvelprophecies.super_soldier.speed.description"
+        },
+        "icon": {
+          "type": "palladium:item",
+          "item": {
+            "id": "minecraft:sugar"
+          }
+        },
+        "title": {
+          "translate": "ability.marvelprophecies.super_soldier.speed"
+        }
+      }
+    }
+  },
+  "icon": {
+    "type": "palladium:item",
+    "item": {
+      "id": "marvelprophecies:super_soldier_serum_vial"
+    }
+  },
+  "name": {
+    "translate": "power.marvelprophecies.super_soldier"
+  }
+}

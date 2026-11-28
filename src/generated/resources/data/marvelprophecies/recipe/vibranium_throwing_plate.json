@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:smithing_transform",
+  "base": "marvelprophecies:vibranium_throwing_disc",
+  "result": {
+    "id": "marvelprophecies:vibranium_throwing_plate"
+  },
+  "template": "palladium:vibranium_ingot"
+}

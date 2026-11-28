@@ -1,0 +1,22 @@
+{
+  "type": "argon:tech_table_crafting",
+  "pattern": [
+    " n ",
+    " d ",
+    " p "
+  ],
+  "key": {
+    "n": "palladium:vibranium_nugget",
+    "d": "marvelprophecies:vibranium_throwing_disc",
+    "p": "marvelprophecies:vibranium_throwing_plate"
+  },
+  "mirror": false,
+  "tool": { "ingredient": "minecraft:shield", "mode": "consumed", "amount": 1 },
+  "result": {
+    "item": {
+      "id": "marvelprophecies:vibranium_shield",
+      "count": 1
+    }
+  },
+  "time": 100
+}

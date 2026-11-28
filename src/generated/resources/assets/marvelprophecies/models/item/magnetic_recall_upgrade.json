@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "marvelprophecies:item/magnetic_recall_upgrade"
+  }
+}

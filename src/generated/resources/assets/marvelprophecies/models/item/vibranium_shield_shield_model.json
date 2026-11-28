@@ -1,0 +1,6 @@
+{
+  "parent": "marvelprophecies:custom/vibranium_shield_model",
+  "textures": {
+    "2": "marvelprophecies:item/model/vibranium_shield_model"
+  }
+}

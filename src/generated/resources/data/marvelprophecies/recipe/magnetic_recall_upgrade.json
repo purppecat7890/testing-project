@@ -1,0 +1,6 @@
+{
+  "type": "palladium:item_upgrade",
+  "base": "#marvelprophecies:magnetic_recall_applicable",
+  "template": "marvelprophecies:magnetic_recall_upgrade",
+  "upgrade": "marvelprophecies:magnetic_recall"
+}

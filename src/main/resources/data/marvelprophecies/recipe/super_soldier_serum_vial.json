@@ -1,0 +1,30 @@
+{
+  "type": "argon:tech_table_crafting",
+  "pattern": [
+    " s ",
+    "fdr",
+    " j "
+  ],
+  "key": {
+    "d": "argon:empty_dna_vial",
+    "s": "minecraft:iron_block",
+    "f": "minecraft:phantom_membrane",
+    "r": "minecraft:leather",
+    "j": "minecraft:experience_bottle"
+  },
+  "mirror": false,
+  "tool": { "ingredient": "marvelprophecies:super_soldier_serum_vial", "mode": "consumed", "amount": 1 },
+  "result": {
+    "item": {
+      "id": "argon:filled_dna_vial",
+      "count": 1,
+      "components": {
+        "argon:stored_power": {
+          "power": "marvelprophecies:super_soldier",
+          "colors": [3928772]
+        }
+      }
+    }
+  },
+  "time": 100
+}

@@ -17,6 +17,5 @@ public class MarvelPropheceisClient {
     }
 
     @SubscribeEvent
-    static void onClientSetup(FMLClientSetupEvent event) {
-    }
+    static void onClientSetup(FMLClientSetupEvent event) {}
 }

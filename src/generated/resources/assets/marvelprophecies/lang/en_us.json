@@ -1,0 +1,21 @@
+{
+  "ability.marvelprophecies.super_soldier.jump_boost": "Combat Leap",
+  "ability.marvelprophecies.super_soldier.jump_boost.description": "Enhances jump strength to clear obstacles and rooftops.",
+  "ability.marvelprophecies.super_soldier.physique": "Enhanced Physique",
+  "ability.marvelprophecies.super_soldier.physique.description": "Reinforces natural durability with bonus armor and toughness.",
+  "ability.marvelprophecies.super_soldier.speed": "Tactical Sprint",
+  "ability.marvelprophecies.super_soldier.speed.description": "Boosts movement speed for sustained pursuits and evasion.",
+  "entity.marvelprophecies.throwing_disc": "Throwing Disc",
+  "fluid.marvelprophecies.super_soldier_serum": "Super Soldier Serum",
+  "item.marvelprophecies.captain_america_shield": "Captain America Shield",
+  "item.marvelprophecies.magnetic_recall_upgrade": "Magnetic Recall Upgrade",
+  "item.marvelprophecies.super_soldier_serum_vial": "Super Soldier Serum Vial",
+  "item.marvelprophecies.vibranium_shield": "Vibranium Shield",
+  "item.marvelprophecies.vibranium_throwing_disc": "Vibranium Throwing Disc",
+  "item.marvelprophecies.vibranium_throwing_plate": "Vibranium Throwing Plate",
+  "palladium.item_upgrade.marvelprophecies.magnetic_recall": "Magnetic Recall",
+  "power.marvelprophecies.super_soldier": "Super Soldier",
+  "tag.item.c.unbreakable": "Unbreakable",
+  "tag.item.marvelprophecies.magnetic_recall_applicable": "Magnetic Recall Applicable",
+  "tag.item.marvelprophecies.shields": "Shields"
+}

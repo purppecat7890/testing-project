@@ -1,0 +1,18 @@
+{
+  "type": "argon:chemical_synthesizing",
+  "extraction_items": "palladium:vial",
+  "ingredients": [
+    "minecraft:glowstone_dust",
+    "minecraft:glowstone_dust",
+    "minecraft:golden_apple",
+    "minecraft:ghast_tear",
+    "minecraft:blaze_powder",
+    "minecraft:sugar",
+    "minecraft:rabbit_foot"
+  ],
+  "input_amount": 5000,
+  "input_fluid": "minecraft:water",
+  "output_amount": 500,
+  "output_fluid": "marvelprophecies:super_soldier_serum",
+  "processing_time": 200
+}
